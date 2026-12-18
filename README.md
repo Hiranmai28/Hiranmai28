@@ -1,6 +1,12 @@
 ## Hi there 👋
 
-I'm a **data and AI practitioner** and recent **M.S. in Data Science graduate** from Northeastern University in Boston. I build **LLM-powered** systems, data pipelines, and machine learning workflows end to end, turning messy real-world data into useful products. Here's a bit more about me:
+I'm a **data and AI practitioner** and recent **M.S. in Data Science graduate** from Northeastern University in Boston, currently working as an **AI Engineer, Analytics at Humanitarians AI**. I build **Agentic AI, LLM-powered** systems, data pipelines, analytics, and machine learning workflows end to end, turning messy real-world data into useful products, with a focus on **healthcare**.
+
+### 💼 Where I've Been:
+At **Alexion, AstraZeneca Rare Disease**, I joined the GPPM team as the **embedded data person** for a rare disease portfolio and ended up working with almost every function that touched it, from Finance and Operations to Regulatory, Risk & Issues, and Governance. Along the way, I helped move the team onto **Planisware**, built a **data quality leaderboard** that turned "the numbers look off" into something teams could measure and fix, and proposed a **Copilot agent** that took over the questions people used to answer by hand. What I enjoyed most was being the bridge between data nobody trusted yet and a decision someone could stand behind.
+
+### 🎯 Where I'm Headed:
+I want to build **AI and data products** that make healthcare easier to understand and access, and that people can trust because the data behind them is right.
 
 ### 🌱 Currently Exploring:
 - **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, and **Agentic AI** systems.
@@ -10,11 +16,13 @@ I'm a **data and AI practitioner** and recent **M.S. in Data Science graduate** 
 - **MLOps** and productionizing ML workflows at scale.
 
 ### 👯 Looking to Collaborate On:
-- Applications of **Generative AI** and **LLM-powered solutions** for real-world challenges.
-- Building **RAG pipelines** and **agentic AI systems** for intelligent automation.
-- **Data and analytics engineering** projects that drive product and business decisions.
-- Cutting-edge **NLP research** and **social impact** initiatives.
+- **Healthcare and health tech** projects that make care, coverage, and costs easier to understand.
+- **AI in education**, including adaptive tutors and tools that help every learner keep up.
+- **RAG and agentic AI systems** built on real public and enterprise data, with outputs people can verify.
+- **Evaluation and reliability** of LLM applications, from test sets to human feedback loops.
+- **Analytics engineering** that turns messy data into trusted metrics teams can act on.
 
+- 
 ### 📫 How to Reach Me:
 - **LinkedIn**: [Hiranmai Devarasetty](https://www.linkedin.com/in/hiranmaidev/)
 
@@ -56,6 +64,6 @@ I'm a **data and AI practitioner** and recent **M.S. in Data Science graduate** 
 
 
 ### ⚡ Fun Fact:
-I enjoy experimenting in the kitchen 🍰 and finding ways to connect my love for **baking** with **data science**—because both require precision and creativity!
+I enjoy experimenting in the kitchen 🍰 and finding ways to connect my love for **baking** with **data science** because both require precision and creativity!
 
 
